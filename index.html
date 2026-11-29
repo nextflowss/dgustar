@@ -60,6 +60,9 @@
 @media(min-width:700px){.product-art{aspect-ratio:1.24}.product-info{min-height:26px;margin-top:9px}}
 @media(max-width:355px){.product-info{gap:4px;min-height:22px}.product-info>.arrow{width:13px;height:13px}}
 
+
+/* Review link uses the same icon and button geometry as the other links. */
+.review .symbol{background:#f1e8f5;color:#8b528d}
 </style>
 </head>
 <body>
@@ -75,6 +78,7 @@
 <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C6 2 3 9 5 16s15 5 15-12ZM5 19c4-4 7-7 11-11"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L19 7" stroke-width="3"/></symbol>
+<symbol id="i-review" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6.2A7.5 7.5 0 0 1 4 11.5V10a7 7 0 0 1 7-7h2a7 7 0 0 1 7 7Z"/><path d="M8 9h8m-8 4h5"/></symbol>
 </defs></svg>
 <main>
 <section class="top" aria-labelledby="titulo">
@@ -90,6 +94,7 @@
 <a class="link primary" href="https://instadelivery.com.br/dgustar"><span class="symbol"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></span><span class="link-copy"><strong>Acessar cardápio</strong><small>Escolha suas delícias e faça seu pedido</small></span><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a class="link wa" href="https://api.whatsapp.com/send/?phone=5598991696399&amp;text=Oi&amp;type=phone_number&amp;app_absent=0"><span class="symbol"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></span><span class="link-copy"><strong>Fale no WhatsApp</strong><small>Estamos a um toque de distância</small></span><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a class="link location" href="https://maps.app.goo.gl/T3f8ceDsLnVMP3Jv5"><span class="symbol"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="link-copy"><strong>Como chegar</strong><small>Encontre nossa loja no Google Maps</small></span><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a class="link review" id="google-review" href="https://share.google/WJJIIXOIzm91gxIPs" aria-label="Avalie a Dgustar no Google Maps"><span class="symbol"><svg class="icon" aria-hidden="true"><use href="#i-review"/></svg></span><span class="link-copy"><strong>Avalie no Google</strong><small>Conte como foi sua experiência</small></span><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </nav>
 <p class="address">Rua da Liberdade, 120 · Vargem Grande – MA</p>
 <a class="scroll" href="#delicias">Descubra nossas delícias <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
